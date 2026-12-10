@@ -2039,7 +2039,7 @@
 - [bcbio/bcbio-nextgen](https://github.com/bcbio/bcbio-nextgen) - Validated, scalable, community developed variant calling, RNA-seq and small RNA analysis
 - [latchbio/latch](https://github.com/latchbio/latch) - a python bioinformatics framework
 - [raccrompton/BookBuilder](https://github.com/raccrompton/BookBuilder) - An automatic Chess opening repertoire Builder
-- [openvax/mhcnames](https://github.com/openvax/mhcnames) - All the fun and adventure of MHC naming, now in Python
+- [openvax/mhcnames](https://github.com/openvax/mhcnames) - [DEPRECATED - use pirl-unc/mhcgnomes] All the fun and adventure of MHC naming, now in Python
 - [CodedotAl/gpt-code-clippy](https://github.com/CodedotAl/gpt-code-clippy) - Full description can be found here: https://discuss.huggingface.co/t/pretrain-gpt-neo-for-open-source-github-copilot-model/7678?u=ncoop57
 - [ix-ai/smtp](https://github.com/ix-ai/smtp) - This is a SMTP docker container for sending emails. You can also relay emails to gmail and amazon SES.
 - [KarchinLab/mhcnuggets](https://github.com/KarchinLab/mhcnuggets) - MHC Class I and Class II neoantigen binding prediction
