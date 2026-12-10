@@ -740,7 +740,7 @@
 - [smithlabcode/ribotricer](https://github.com/smithlabcode/ribotricer) - A tool for accurately detecting actively translating ORFs from Ribo-seq data
 - [bcbio/bcbio-nextgen](https://github.com/bcbio/bcbio-nextgen) - Validated, scalable, community developed variant calling, RNA-seq and small RNA analysis
 - [latchbio/latch](https://github.com/latchbio/latch) - a python bioinformatics framework
-- [openvax/mhcnames](https://github.com/openvax/mhcnames) - All the fun and adventure of MHC naming, now in Python
+- [openvax/mhcnames](https://github.com/openvax/mhcnames) - [DEPRECATED - use pirl-unc/mhcgnomes] All the fun and adventure of MHC naming, now in Python
 - [CodedotAl/gpt-code-clippy](https://github.com/CodedotAl/gpt-code-clippy) - Full description can be found here: https://discuss.huggingface.co/t/pretrain-gpt-neo-for-open-source-github-copilot-model/7678?u=ncoop57
 - [KarchinLab/mhcnuggets](https://github.com/KarchinLab/mhcnuggets) - MHC Class I and Class II neoantigen binding prediction
 - [GfellerLab/MixMHCpred](https://github.com/GfellerLab/MixMHCpred) - HLA-I ligand predictor
