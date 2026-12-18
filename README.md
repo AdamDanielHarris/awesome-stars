@@ -840,7 +840,6 @@
 - [mastodon/mastodon](https://github.com/mastodon/mastodon) - Your self-hosted, globally interconnected microblogging community
 - [opf/openproject](https://github.com/opf/openproject) - OpenProject is the leading open source project management software for product, project and portfolio management. A powerful Jira alternative with agile planning, issue tracking, roadmaps, Gantt chart
 - [tmuxinator/tmuxinator](https://github.com/tmuxinator/tmuxinator) - Manage complex tmux sessions easily
-- [FAIRMetrics/Metrics](https://github.com/FAIRMetrics/Metrics) - This repository contains the results of the FAIR Metrics Group
 
 ## Rust 
 
@@ -969,6 +968,7 @@
 ## TeX 
 
 - [showyourwork/showyourwork](https://github.com/showyourwork/showyourwork) - A workflow for reproducible and open scientific articles
+- [FAIRMetrics/Metrics](https://github.com/FAIRMetrics/Metrics) - This repository contains the results of the FAIR Metrics Group
 
 ## TypeScript 
 
