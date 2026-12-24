@@ -406,7 +406,6 @@
 - [abbvie-external/Predictive-Interpretable-Neural-Network-for-Druggability-PINNED-](https://github.com/abbvie-external/Predictive-Interpretable-Neural-Network-for-Druggability-PINNED-) - 
 - [frankligy/DeepImmuno](https://github.com/frankligy/DeepImmuno) - Deep-learning empowered prediction and generation of immunogenic epitopes for T cell immunity
 - [MannLabs/PeptDeep-HLA](https://github.com/MannLabs/PeptDeep-HLA) - DL model to predict HLA peptide presentation
-- [openai/openai-cookbook](https://github.com/openai/openai-cookbook) - Examples and guides for using the OpenAI API
 - [jhadden04/lichess-ratings-to-openings-analysis](https://github.com/jhadden04/lichess-ratings-to-openings-analysis) - 
 
 ## Kotlin 
@@ -705,10 +704,12 @@
 - [lgandx/Responder](https://github.com/lgandx/Responder) - Responder is a LLMNR, NBT-NS and MDNS poisoner, with built-in HTTP/SMB/MSSQL/FTP/LDAP rogue authentication server supporting NTLMv1/NTLMv2/LMv2, Extended Security NTLMSSP and Basic HTTP authentication
 - [sczhou/CodeFormer](https://github.com/sczhou/CodeFormer) - [NeurIPS 2022] Towards Robust Blind Face Restoration with Codebook Lookup Transformer
 - [Z4nzu/hackingtool](https://github.com/Z4nzu/hackingtool) - ALL IN ONE Hacking Tool For Hackers
+- [papers-we-love/papers-we-love](https://github.com/papers-we-love/papers-we-love) - Papers from the computer science community to read and discuss.
 - [brycedrennan/imaginAIry](https://github.com/brycedrennan/imaginAIry) - Pythonic AI generation of images and videos
 - [llm-workflow-engine/llm-workflow-engine](https://github.com/llm-workflow-engine/llm-workflow-engine) - Power CLI and Workflow manager for LLMs (core package)
 - [openai/openai-python](https://github.com/openai/openai-python) - The official Python library for the OpenAI API
 - [karpathy/minGPT](https://github.com/karpathy/minGPT) - A minimal PyTorch re-implementation of the OpenAI GPT (Generative Pretrained Transformer) training
+- [openai/openai-cookbook](https://github.com/openai/openai-cookbook) - Examples and guides for using the OpenAI API
 - [acheong08/ChatGPT](https://github.com/acheong08/ChatGPT) - Reverse engineered ChatGPT API
 - [okadalabipr/ccle_extractor](https://github.com/okadalabipr/ccle_extractor) - Python script for extracting dataset from CCLE (Cancer Cell Line Encyclopedia)
 - [umccr/neoantigens](https://github.com/umccr/neoantigens) - 🏺 Exploring novel tumor epitope identification
@@ -923,7 +924,6 @@
 - [mamba-org/micromamba-docker](https://github.com/mamba-org/micromamba-docker) - Rapid builds of small Conda-based containers using micromamba.
 - [Security-Onion-Solutions/securityonion](https://github.com/Security-Onion-Solutions/securityonion) - Security Onion is a free and open platform for threat hunting, enterprise security monitoring, and log management. It includes our own interfaces for alerting, dashboards, hunting, PCAP, detections, a
 - [ianchb/MIUI-Flash-Freely](https://github.com/ianchb/MIUI-Flash-Freely) - By changing the "support_ota_validate" value in the device_features file of any available Xiaomi or Redmi phone running MIUI 12/12.5/13 to "false", it is possible to freely select the .zip package in 
-- [papers-we-love/papers-we-love](https://github.com/papers-we-love/papers-we-love) - Papers from the computer science community to read and discuss.
 - [grst/rstudio-server-conda](https://github.com/grst/rstudio-server-conda) - Run Rstudio Server in a conda environment
 - [ix-ai/smtp](https://github.com/ix-ai/smtp) - This is a SMTP docker container for sending emails. You can also relay emails to gmail and amazon SES.
 - [deajan/osync](https://github.com/deajan/osync) - A robust two way (bidirectional) file sync script based on rsync with fault tolerance, POSIX ACL support, time control and near realtime sync
