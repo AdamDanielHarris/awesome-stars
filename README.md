@@ -84,6 +84,7 @@
 
 ## C 
 
+- [h0m3us3r/w1700k-sdr](https://github.com/h0m3us3r/w1700k-sdr) - 
 - [JonGilmore/vtech-baby-pro-bridge](https://github.com/JonGilmore/vtech-baby-pro-bridge) - Native bridge + reverse-engineering writeup that pulls live 1080p H.264 from a VTech Baby Pro (RM series) baby monitor over LAN - no cloud, no phone app. Republishes as RTSP/WebRTC for Frigate/Home As
 - [bahamas10/sshp](https://github.com/bahamas10/sshp) - Parallel SSH Executor
 - [Quentin-Anthony/nanoMPI](https://github.com/Quentin-Anthony/nanoMPI) - Simple MPI implementation for prototyping or learning
